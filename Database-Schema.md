@@ -36,27 +36,45 @@ Likes
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
 
-Orders
-| Column Name   | Data Type       | Details|
-| ------------- |:-------------| -----|
-| `id`            | integer | not null, primary key |
-
 Roasters
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`            | integer | not null, primary key |
+| `name`        | string | not null, indexed, unique |
+| `location`      | string | not null |
+| `description`   | text | not null |
+| `fun_fact`   | text | not null |
 
 Taste Profiles
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`            | integer | not null, primary key |
+| `user_id`       | integer | not null, foreign key, unique |
+| `experience_level` | integer | not null, range(1-4) |
+| `brew_method` | string | not null |
+| `additions` | string | not null|
+|`roast`| integer | not null, range(1-5)|
+|`taste`| string | not null |
+|`ground`| boolean| not null|
+
+
+
+
 
 Matches
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
-| `id`            | integer | not null, primary key |
+| `id`          | integer | not null, primary key |
+| `user_id`     | integer | not null, foreign key |
+| `coffee_id`     | integer | not null, foreign key |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
 
 Cart
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
-| `id`            | integer | not null, primary key |
+| `id`          | integer | not null, primary key |
+| `user_id`     | integer | not null, foreign key |
+| `coffee_id`     | integer | not null, foreign key |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
