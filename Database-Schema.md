@@ -53,7 +53,7 @@ Taste Profiles
 | `experience_level` | integer | not null, range(1-4) |
 | `brew_method` | string | not null |
 | `additions` | string | not null|
-|`roast`| integer | not null, range(1-5)|
+|`roast`| integer | not null, range(1-3)|
 |`taste`| string | not null |
 |`ground`| boolean| not null|
 
