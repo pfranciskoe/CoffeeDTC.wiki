@@ -21,10 +21,10 @@ Coffees
 | `roast`   | integer | not null, range(1-5) |
 |`flavor` |array| not null|
 |`roaster_id`| integer|not null, foreign key|
-|`region`|string| not null|
-|`country`|string| not null|
 |`single_origin`| boolean| not null|
 |`weight`| integer| not null|
+|`grind`| integer| allow null|
+|`price`| float | not null|
 | `fair_trade`| boolean| not null|
 
 Likes
