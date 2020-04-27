@@ -24,3 +24,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `UserProfile`
 * /onboarding/:question
   * `QuestionForm`
+* /ratings
+  * `RatingForm`
