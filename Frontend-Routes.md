@@ -22,5 +22,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `RoasterProfile`
 * /my-subscription
   * `UserProfile`
-* /onboarding/:question-id
+* /onboarding/:question
   * `QuestionForm`
