@@ -2,7 +2,7 @@
     * GET / StaticPagesController root
 # API Endpoints
 ### `users`
-* `GET /api/users`     get user information
+* `GET /api/users/:id`     get user information
 * `POST /api/users`   sign up a new user
 ### `session`
 * `POST /api/session`  login
