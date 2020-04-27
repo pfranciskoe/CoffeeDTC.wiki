@@ -11,12 +11,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * /login
   * `SessionForm`
 * /signup
-  * `SessionForm
-* /recommendation
+  * `SessionForm`
 * /coffees
+  * `CoffeeIndex`
 * /coffees/:coffee-id
+  * `CoffeeProfile`
 * /roasters
-
+  * `RoasterIndex`
 * /roasters/:roaster-id
   *`RoasterProfile`
 * /my-subscription
