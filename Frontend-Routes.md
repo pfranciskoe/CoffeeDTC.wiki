@@ -13,6 +13,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * /signup
   * `SessionForm
 * /recommendation
-* /coffee
+* /coffees
+* /coffees/:coffee-id
+* /roasters
+
+* /roasters/:roaster-id
+  *`RoasterProfile`
 * /my-subscription
-* /onboarding/question/1
+  *`UserProfile`
+* /onboarding/:question-id
+  * `QuestionForm`
