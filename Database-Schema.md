@@ -22,7 +22,6 @@ Coffees
 |`roaster_id`| integer|not null, foreign key|
 |`single_origin`| boolean| not null|
 |`weight`| integer| not null|
-|`grind`| integer| allow null|
 |`price`| float | not null|
 | `fair_trade`| boolean| not null|
 | `image_link` | string | not null|
