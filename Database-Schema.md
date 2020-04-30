@@ -26,6 +26,7 @@ Coffees
 |`price`| float | not null|
 | `fair_trade`| boolean| not null|
 | `image_link` | string | not null|
+
 Likes
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
