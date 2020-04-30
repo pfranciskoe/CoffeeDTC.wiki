@@ -19,7 +19,6 @@ Coffees
 | `name`        | string | not null, indexed, unique |
 | `description`   | text | not null |
 | `roast`   | integer | not null, range(1-5) |
-|`flavor` |array| not null|
 |`roaster_id`| integer|not null, foreign key|
 |`single_origin`| boolean| not null|
 |`weight`| integer| not null|
