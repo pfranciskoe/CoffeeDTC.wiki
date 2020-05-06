@@ -18,6 +18,6 @@ Coffee data will be added to the user's taste profile.
 Users can view coffees in the store
 Users can add coffee to their cart
 Users can sort and coffees based on various filters
-6. Google maps integration on coffee show page ( 1 day)
+6. - [ ] Google maps integration on coffee show page ( 1 day)
 Users can see where there coffee came from on a map
-7. Production README (0.5 days)
+7. - [ ] Production README (0.5 days)
