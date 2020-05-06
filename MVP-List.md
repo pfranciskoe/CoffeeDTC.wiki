@@ -10,7 +10,7 @@ Users can't use certain features without logging in (viewing profile & changing 
 New Users can fill out a taste quiz
 Existing Users can retake the quiz to adjust their profile
 Users will receive suggestions based on results
-4. - [ ] Cart (2 days)
+4. - [x] Cart (2 days)
 Users can delete items from their cart
 Users can add coffee to their cart
 Users can checkout
