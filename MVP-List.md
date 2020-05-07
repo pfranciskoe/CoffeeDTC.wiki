@@ -22,7 +22,8 @@ Users can view coffee details.
 Users can view associated roaster details.
 Users can add coffees to cart from this page.
 7. - [x] Google maps integration
-Users can see where there coffee came from on a map
-8. - [ ] Mobile Friendly Design
+Users can see where their coffee came from on a map
+8. - [ ] Mobile Friendly Design & Dynamic Loading Screens
 App will fully scale to a mobile friendly interface.
+All components will have loading screens in case of slower clients
 10. - [ ] Production README (0.5 days)
