@@ -8,6 +8,6 @@ Welcome to the DTCoffee wiki!
 
 * [Frontend Routes](https://github.com/pfranciskoe/CoffeeDTC/wiki/Frontend-Routes)
 
-* [https://github.com/pfranciskoe/CoffeeDTC/wiki/MVP-List](MVP List)
+* [MVP List](https://github.com/pfranciskoe/CoffeeDTC/wiki/MVP-List)
 
 * [Sample State](https://github.com/pfranciskoe/CoffeeDTC/wiki/Sample-State)
