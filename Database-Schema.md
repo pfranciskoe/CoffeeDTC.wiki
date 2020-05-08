@@ -1,18 +1,16 @@
-Users
+`users`
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`            | integer | not null, primary key |
 | `email`          | string | not null, indexed, unique |
-| `username`        | string | not null, indexed, unique |
 | `password_digest` | string      | not null |
 | `session_token` | string      | not null, indexed, unique |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-Coffees
+`dtcoffees`
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`          | integer | not null, primary key |
@@ -23,28 +21,27 @@ Coffees
 |`single_origin`| boolean| not null|
 |`weight`| integer| not null|
 |`price`| float | not null|
+|`flavors`| string | not null|
 | `fair_trade`| boolean| not null|
-| `image_link` | string | not null|
-
-Likes
-| Column Name   | Data Type       | Details|
-| ------------- |:-------------| -----|
-| `id`          | integer | not null, primary key |
-| `user_id`     | integer | not null, foreign key |
-| `coffee_id`     | integer | not null, foreign key |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
+* index on `name, unique: true`
+* foreign_key `roaster_id` references `roasters`
 
-Roasters
+`roasters`
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`            | integer | not null, primary key |
 | `name`        | string | not null, indexed, unique |
-| `location`      | string | not null |
+| `lat`      | integer | not null |
+| `lng`      | integer | not null |
 | `description`   | text | not null |
 | `fun_fact`   | text | not null |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+* index on `name, unique: true`
 
-Taste Profiles
+`taste_profiles`
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`            | integer | not null, primary key |
@@ -55,25 +52,42 @@ Taste Profiles
 |`roast`| integer | not null, range(1-3)|
 |`taste`| string | not null |
 |`ground`| boolean| not null|
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+* index on `user_id, unique: true`
+* foreign_key `user_id` references `users`
 
-
-
-
-
-Matches
+`matches`
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`          | integer | not null, primary key |
 | `user_id`     | integer | not null, foreign key |
-| `coffee_id`     | integer | not null, foreign key |
+| `coffee_id`   | integer | not null, foreign key |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
+* index on `name, unique: true`
+* foreign_key `coffee_id` references `dtcoffees`
 
-Cart
+`cart`
 | Column Name   | Data Type       | Details|
 | ------------- |:-------------| -----|
 | `id`          | integer | not null, primary key |
 | `user_id`     | integer | not null, foreign key |
-| `coffee_id`     | integer | not null, foreign key |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
+* index on `user_id, unique: true`
+* foreign_key `user_id` references `user`
+
+
+`cart_item`
+| Column Name   | Data Type       | Details|
+| ------------- |:-------------| -----|
+| `id`          | integer | not null, primary key |
+| `cart_id`     | integer | not null, foreign key |
+| `coffee_id`    | integer | not null, foreign key |
+| `quantity`    | integer | not null, foreign key |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* foreign_key `cart_id` references `carts`
+
