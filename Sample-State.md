@@ -1,17 +1,25 @@
 ```{
+    cart:{
+            42:{
+                quanitity: 2,
+                coffeId: 1,
+                id: 4
+            }   
+        },
     entities:{
-        user:{
+        users:{
             id: 6,
             username: coffee_guy,
-            coffee_taste: 4,
-            coffee_matches:[1,12]
+            tasteProfile: 4,
+            matches:[1,12]
         },
+        
         coffee_taste:{
-                experience_level: 4,
-                brew_method: 'moka pot',
+                experienceLevel: 4,
+                brewMethod: 'moka pot',
                 additions:  'none',
                 roast: '3',
-                taste: 'medium',
+                adventure: 'medium',
                 ground: false,
         },
         coffees:{
@@ -22,10 +30,11 @@
                     'The sweet and balanced coffee that started it all. Hair Bender is our most popular coffee with good reason – it’s a day-maker however you brew it.',
                 roast: 3,
                 flavor: ['cherry','toffee','fudge'],
-                roaster_id: 1,
-                single_origin: false,
+                roasterId: 1,
+                singleOrigin: false,
                 weight: 15,
-                fair_trade: false,
+                fairTrade: false,
+                photoUrl: "http.com"
             },
             2:{
                 id:12,
@@ -34,12 +43,13 @@
                     'This classic espresso has been part of Intelligentsia's lineup since the very begining. Intensive lot selection means supreme balance & syrupy sweetness.',
                 roast: 3,
                 flavor: ['cherry','toffee','fudge'],
-                roaster_id: 13,
-                single_origin: false,
+                roasterId: 13,
+                singleOrigin: false,
                 weight: 12,
                 grind: null,
                 price: 17.65,
-                fair_trade: false
+                fairTrade: false,
+                photoUrl: "http.com"
             }
         },
         roasters:{
@@ -56,8 +66,13 @@
                 fun_fact:"This Chicago roaster is the title sponsor of the Intelligentsia Cup, a 10-day road cycling race around the city."
             }
         }
-        cart:{
-            coffees:[1,13]
+        onboarding:{
+            experienceLevel: 5,
+            brewMethod: 'French Press',
+            additions:  'none',
+            roast: '3',
+            adventure: 'low',
+            ground: false,
         }
     },
     ui: {
@@ -65,7 +80,15 @@
     },
     errors: {
         session: [],
-        cart:[],
-        survey:[]
+        tasteProfile:[],
+        cart: [],
+        search: []
+    }
+    session: {
+        id: 6
+    }
+    ui:{
+        modal: false,
+        cart: false
     }
 }```
