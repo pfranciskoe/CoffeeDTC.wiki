@@ -26,4 +26,4 @@ Users can see where their coffee came from on a map
 8. - [ ] Mobile Friendly Design & Dynamic Loading Screens
 App will fully scale to a mobile friendly interface.
 All components will have loading screens in case of slower clients
-10. - [ ] Production README (0.5 days)
+10. - [x] Production README (0.5 days)
