@@ -23,4 +23,4 @@ Users can view associated roaster details.
 Users can add coffees to cart from this page.
 7. - [x] Google maps integration(0.25 days)
 Users can see where their coffee came from on a map
-10. - [x] Production README (0.5 days)
+8. - [x] Production README (0.5 days)
