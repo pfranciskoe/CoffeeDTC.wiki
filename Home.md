@@ -1,3 +1,4 @@
-Welcome to the CoffeeDTC wiki!
-Live Link:
-https://dtcoffee.herokuapp.com/#/
+Welcome to the DTCoffee wiki!
+
+[Live Link](https://dtcoffee.herokuapp.com/#/)
+
